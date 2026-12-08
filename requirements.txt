@@ -1,0 +1,6 @@
+numpy>=1.24
+Pillow>=10.1
+# Optional: writes the video if ffmpeg is not on your PATH
+# imageio-ffmpeg
+# Optional: GPU rendering (install the CUDA build from https://pytorch.org)
+# torch
